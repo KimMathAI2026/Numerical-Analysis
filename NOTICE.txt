@@ -1,0 +1,7 @@
+版权与来源
+
+本书参照李庆扬、王能超、易大义编《数值分析》（清华大学出版社）第 5 版及第 6 版公开目录确定知识范围。正文、例题与交互图形独立编写。参考著作的版权归相应权利人所有。公开阅读不代表获得本书原创内容或参考著作的再分发许可。
+
+活页交互设计参考了 derekfuture 的 Livebook，未分发其源码、模型或贴图。地形与载荷校准实验使用解析模型或模拟数据，USGS 3DEP 和 NIST Pontius 仅作参照。晨雾和夜色两幅山湖背景由 ImageGen 生成。
+
+KaTeX、decimal.js 和 Three.js 采用 MIT 许可。KaTeX 字体采用 SIL Open Font License 1.1，保留原版权声明和保留字体名称。许可全文见 third-party/。分发静态站点时须随附构建生成的 THIRD_PARTY_NOTICES.txt 和 licenses/。
